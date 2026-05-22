@@ -1,1 +1,1 @@
-"receita1" "receita2"
+"receita1 do alunoB" "receita2"
